@@ -1,0 +1,84 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Local assistant/tool settings
+.claude/settings.local.json
+
+# Logs and runtime dumps
+*.log
+logs/
+*.pid
+*.seed
+*.tmp
+*.temp
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+*.p12
+*.pem
+
+# Node middleware
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+middleware/node_modules/
+middleware/.wwebjs_auth/
+middleware/.wwebjs_cache/
+middleware/tokens/
+middleware/sessions/
+middleware/**.data.json
+middleware/**.node-persist**
+middleware/**_IGNORE_**
+
+# Browser / WhatsApp Web session profiles
+sessions/
+**/Default/Cache/
+**/Default/Code Cache/
+**/Default/GPUCache/
+**/Default/IndexedDB/
+**/Default/Local Storage/
+**/Default/Session Storage/
+**/Default/Service Worker/
+**/Crashpad/
+**/DevToolsActivePort
+
+# Android local config and generated build output
+android/local.properties
+android/bin/
+android/gen/
+android/obj/
+android/out/
+android/build/
+android/.gradle/
+android/captures/
+android/.externalNativeBuild/
+android/.cxx/
+
+# Android packaged artifacts
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+
+# Java / build tool output
+build/
+out/
+target/
+*.iml
+*.jar
+*.war
+*.ear

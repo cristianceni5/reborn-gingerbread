@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0B141A"
+    android:orientation="vertical"
+    android:padding="0dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/header_green"
+        android:orientation="vertical"
+        android:paddingBottom="10dp"
+        android:paddingLeft="12dp"
+        android:paddingRight="12dp"
+        android:paddingTop="10dp">
+
+        <TextView
+            android:id="@+id/txtLoginTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:drawableLeft="@drawable/ic_key"
+            android:drawablePadding="8dp"
+            android:gravity="center_vertical"
+            android:singleLine="true"
+            android:text="WhatsApp"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:singleLine="true"
+            android:text="Avvio..."
+            android:textColor="#CFE7E2"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/layoutServerConfig"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#111B21"
+        android:orientation="vertical"
+        android:paddingBottom="10dp"
+        android:paddingLeft="12dp"
+        android:paddingRight="12dp"
+        android:paddingTop="10dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Server middleware"
+            android:textColor="#8696A0"
+            android:textSize="11sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <EditText
+                android:id="@+id/editBaseUrl"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@drawable/input_dark"
+                android:inputType="textUri"
+                android:singleLine="true"
+                android:textColor="#E9EDEF"
+                android:textColorHint="#8696A0"
+                android:textSize="12sp" />
+
+            <Button
+                android:id="@+id/btnSaveServer"
+                android:layout_width="66dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="6dp"
+                android:text="@string/save"
+                android:textSize="11sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:paddingBottom="12dp"
+        android:paddingLeft="18dp"
+        android:paddingRight="18dp"
+        android:paddingTop="14dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="Collega un dispositivo"
+            android:textColor="#E9EDEF"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:gravity="center"
+            android:text="Apri WhatsApp sul telefono principale e scansiona il codice."
+            android:textColor="#8696A0"
+            android:textSize="12sp" />
+
+        <ImageView
+            android:id="@+id/imgQR"
+            android:layout_width="280dp"
+            android:layout_height="280dp"
+            android:layout_marginTop="18dp"
+            android:adjustViewBounds="true"
+            android:background="@drawable/qr_panel"
+            android:scaleType="fitCenter" />
+
+        <Button
+            android:id="@+id/btnRefreshQr"
+            android:layout_width="150dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="@string/refresh" />
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#111B21"
+        android:gravity="center"
+        android:paddingBottom="8dp"
+        android:paddingLeft="12dp"
+        android:paddingRight="12dp"
+        android:paddingTop="8dp"
+        android:text="Sessione locale via middleware"
+        android:textColor="#54656F"
+        android:textSize="10sp" />
+</LinearLayout>

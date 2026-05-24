@@ -1,0 +1,17 @@
+{
+  "name": "wa-reborn-middleware",
+  "version": "1.0.0",
+  "private": true,
+  "description": "HTTP middleware for a Gingerbread WhatsApp prototype.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "check": "node check-endpoints.js"
+  },
+  "dependencies": {
+    "@open-wa/wa-automate": "latest",
+    "express": "^4.18.3",
+    "qrcode": "^1.5.4",
+    "whatsapp-web.js": "^1.27.0"
+  }
+}

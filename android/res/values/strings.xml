@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">WA Reborn</string>
+    <string name="server_url">Server URL</string>
+    <string name="save">Salva</string>
+    <string name="search">Cerca</string>
+    <string name="refresh">Aggiorna</string>
+    <string name="send">Invia</string>
+    <string name="back">Indietro</string>
+    <string name="play">Riproduci</string>
+    <string name="message_hint">Messaggio</string>
+</resources>

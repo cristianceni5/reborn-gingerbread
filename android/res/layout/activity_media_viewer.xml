@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#05090B">
+
+    <ImageView
+        android:id="@+id/imgMediaFull"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:adjustViewBounds="true"
+        android:scaleType="fitCenter" />
+
+    <TextView
+        android:id="@+id/txtMediaStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:background="@drawable/empty_panel"
+        android:text="Caricamento..."
+        android:textColor="#AEBAC1"
+        android:textSize="13sp" />
+
+    <ImageButton
+        android:id="@+id/btnCloseViewer"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_gravity="left|top"
+        android:layout_margin="10dp"
+        android:background="@drawable/btn_header"
+        android:contentDescription="@string/back"
+        android:padding="7dp"
+        android:scaleType="center"
+        android:src="@drawable/ic_arrow_back" />
+</FrameLayout>
